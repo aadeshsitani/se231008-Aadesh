@@ -1,0 +1,23 @@
+name: My First CI CD Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome
+        run: echo "Hello from GitHub Actions!"
+
+      - name: Check project
+        run: echo "My project is running successfully!"
+
+      - name: Show student name
+        run: echo "Student: Aadesh"
+
+      - name: Pipeline completed
+        run: echo "CI CD Pipeline completed successfully!"
